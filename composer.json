@@ -12,7 +12,7 @@
         "doctrine/orm": "~2.4",
         "rhumsaa/uuid": "~2.7",
         "silex/silex": "~1.2",
-        "symfony/process": "~2.5",
+        "symfony/process": "~5.4",
         "silex/web-profiler": "~1.0",
         "monolog/monolog": "~1.10"
     },
